@@ -15,6 +15,7 @@ Welcome to the Hydraulics wiki!
 * [11_Dams_and_Reservoirs](https://github.com/monroews/Hydraulics/raw/master/11_Dams_and_Reservoirs.pptx)
 * [12_Stream_Restoration](https://github.com/monroews/Hydraulics/raw/master/12_Stream_Restoration.pptx)
 * [Colomoncagua_water_supply](https://github.com/monroews/Hydraulics/raw/master/Colomoncagua_water_supply.pptx)
+* [Jets and Plumes](https://github.com/monroews/Hydraulics/raw/master/Jets_%26_Plumes.pptx)
 * [Enviro_Fluid_Mech](https://github.com/monroews/Hydraulics/raw/master/Enviro_Fluid_Mech.pptx)
 * [Flood_Control](https://github.com/monroews/Hydraulics/raw/master/Flood_Control.pptx)
 * [Groundwater](https://github.com/monroews/Hydraulics/raw/master/Groundwater.pptx)
